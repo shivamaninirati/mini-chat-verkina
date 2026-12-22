@@ -1,0 +1,13 @@
+name: mini_chat
+description: A one-screen chat app.
+publish_to: none
+
+environment:
+  sdk: ^3.4.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
